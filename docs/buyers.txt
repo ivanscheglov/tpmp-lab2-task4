@@ -1,0 +1,5 @@
+Ivanov;Ivan;Ivanovich;male;Russian;180;75.5;1990;05;15;291234567;Brest;Lenina;10;25;1234567890123456;BY20AKBB001
+Petrov;Petr;Petrovich;male;Belarusian;175;80.0;1985;08;22;291111111;Minsk;Pushkina;5;12;9876543210987654;BY20AKBB002
+Sidorova;Anna;Ivanovna;female;Russian;165;60.0;1995;03;10;292222222;Brest;Moskovskaya;3;7;1111222233334444;BY20AKBB003
+Kozlov;Sergei;Nikolaevich;male;Belarusian;182;90.0;1988;11;30;293333333;Grodno;Sovetskaya;1;1;5555666677778888;BY20AKBB004
+Novikova;Maria;Alekseevna;female;Russian;170;55.0;2000;07;04;294444444;Brest;Kirova;8;14;9999000011112222;BY20AKBB005

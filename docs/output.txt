@@ -1,0 +1,3 @@
+Ivanov Ivan Ivanovich | Brest | 1990/05/15 | 291234567
+Sidorova Anna Ivanovna | Brest | 1995/03/10 | 292222222
+Novikova Maria Alekseevna | Brest | 2000/07/04 | 294444444
